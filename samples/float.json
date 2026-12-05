@@ -1,0 +1,16 @@
+{
+  "application_date": "2026-12-15",
+  "gse": "fannie",
+  "occupancy": "principal",
+  "project": {"total_units": 48, "attached": true, "master_association": false, "status": "established", "conveyed_units": 0, "developer_rental_units": 0},
+  "delinquency": {"regular_60plus_units": 5, "special": []},
+  "budget": {
+    "assessment_income": 637500.5,
+    "excluded_income": {"incidental": "0", "owner_utilities": "0", "reserve_account": "0", "special_assessment": "0"},
+    "reserve_allocation": "60000"
+  },
+  "owners": [],
+  "space": {"total_sqft": "120000", "commercial_sqft": "0", "commercial_parking_sqft": "0", "in_sfha": false},
+  "repairs": {"unfunded_12mo_total": "0", "critical_conditions": [], "evacuation_order": false},
+  "stated": {"review_type": "full", "eligible": true, "failed_tests": []}
+}

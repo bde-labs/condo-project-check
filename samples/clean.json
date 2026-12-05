@@ -1,0 +1,19 @@
+{
+  "application_date": "2026-12-15",
+  "gse": "fannie",
+  "occupancy": "principal",
+  "project": {"total_units": 48, "attached": true, "master_association": false, "status": "established", "conveyed_units": 0, "developer_rental_units": 0},
+  "delinquency": {"regular_60plus_units": 5, "special": [{"id": "roof", "units_60plus": 3}]},
+  "budget": {
+    "assessment_income": "637500",
+    "excluded_income": {"incidental": "25000", "owner_utilities": "0", "reserve_account": "12500", "special_assessment": "0"},
+    "reserve_allocation": "60000"
+  },
+  "owners": [
+    {"entity": "Sponsor-LLC", "units": 9, "excludable_units": {"vacant_marketed_sponsor": 2, "affordable_nonprofit": 0}},
+    {"entity": "Holder-A", "units": 4, "excludable_units": {"vacant_marketed_sponsor": 0, "affordable_nonprofit": 0}}
+  ],
+  "space": {"total_sqft": "120000", "commercial_sqft": "30000", "commercial_parking_sqft": "5000", "in_sfha": false},
+  "repairs": {"unfunded_12mo_total": "120000", "critical_conditions": [], "evacuation_order": false},
+  "stated": {"review_type": "full", "eligible": true, "failed_tests": []}
+}
